@@ -6,7 +6,7 @@ In 3D printers, the implementation of the Z-axis is crucial for the vertical mov
     - Cantilever print bed: Here, the bed is guided at the rear of the printer with two linear guides and moved with a single threaded spindle at the rear of the printer.
     - Double-sided bed guide: In this variant, linear guides are located at the four corners of the print bed. It is moved on both sides of the print bed using two spindles.
 3. Cartesian printers: These printers are the most complex, as all axes are executed by the print head. Movement in all three directions is achieved by serially coupling three axes. An example of this design is the Voron2 printer.
-![Print Bed Variants](/images/wiki/01_Skizzen/Bett_Führungen_01.png)
+![Print Bed Variants](/images/Wiki/01_Skizzen/Bett_Führungen_01.png)
 
 
 
